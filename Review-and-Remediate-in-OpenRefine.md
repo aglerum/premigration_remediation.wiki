@@ -1,0 +1,34 @@
+--A WORK IN PROGRESS!
+
+## Format the Open Refine data
+Note: Formatting is not required, but it easier to identify columns with shorter names. Blank rows should be removed.
+
+1.	Open in the "elements" file in OpenRefine (e.g. `fsmed_elements.xml`).
+2.	Remove columns for the parent elements: `record`, `record - tags`, and `record - tags - codes`.
+3.	In the **All** column pull down menu, go to **Edit columns>>Re-order / Remove columns...**.
+4.	Move columns to this order: **bib** | **tag** | **text** | [codes].
+5.	Rename columns to remove all preceding sibling names. e.g. `record - tag - codes - FTaSU` becomes `FTaSU`.
+6.	In the **bib** column pull down menu, go to **Edit cells>>Fill down**.
+7.	In the **tag** column pull down menu, go to **Filter>>Text Filter**.
+8.	In the **Facet/Filter** panel, select **blank**.
+9.	In the **All** column pull down menu, go to **Edit rows>>Remove all matching rows**.
+10.	Close the **Facet/Filter** panel.
+
+## Examine 500 fields for possible local data 
+
+1.	In the **tag** column pull down menu, go to **Filter>>Text Filter**.
+2.	In the **Facet/Filter** panel, select **500**.
+3.	In the **tag** column pull down menu, go to **Edit rows>>Cluster and edit**.
+4.	Chose the most common version of the notes or preferred note.
+    * Select any quoted notes with caution. Sometimes only difference is incorrect punctuation or spacing (e.g., note missing period at end or an extra or missing space). For RDA, capitalization does matter, however, okay to make local or consortial decision on standardizing capitalization in notes. For example, there may be instances of `500 __ "July 12, 2003."` and `500 __ July 12, 2016.` These could be standardized as a recorded note (`500 __ July 12, 2016.`). However, in the case of a series-like phrase, the note should be transcribed and quoted. To determine if these similar notes are found in the same record, click **Browse this Cluster** at the bottom of that text group. This option only appears if the selection box is unchecked.
+    * Occasionally, there will situations where the same data is present in multiple 500 fields and one has a $5 and the other one doesn't. Search OCLC to confirm if this is truly local data. For example, "Author's autograph presentation copy. Signed." looks like a local note, but the record is for an online version, and since this is true for the digitized copy, it is not a local note. 
+1.	Correct any errors, such as `Title from BioMed Central archive volume screen (viewed Mar.9, 2005)` to `...(viewed Mar. 9, 2005)`.
+5.	Click **Merge selected and Close**.
+6.	In the **tag** column pull down menu, go to **Filter>>Text Filter**.
+7.	In the **Facet/Filter** panel, select **500** then **Sort by count**.
+8.	Scan the list to identify possible local notes. e.g. `Donated by Dr. Charlotte Maguire.` with only one code -- `FtaSU`.
+9.	If the note is determined to be local:
+    1.	In the **Facet/Filter** panel, select the local note.
+    1.	In the **tag** column, select the cell of the first row, click **Edit**, enter **590**, then **Apply to All Identical Cells**.
+10.	If the note doesn't have an institutional prefix, select the cell of the first row, click **Edit**, enter the prefix, then **Apply to All Identical Cells**.
+11.	If the note indicates an institution, but there isn't a $5 code, add the Institution Branch (i.e. `FSU Libraries`) in the column for the appropriate MARC Organization Code.
