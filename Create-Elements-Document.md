@@ -1,3 +1,5 @@
+--A WORK IN PROGRESS!
+
 #Elements
 An "Elements" document is created to reformat MARC fields into a structure conducive for manipulation in OpenRefine. The transformation also adds institutional prefixes to existing 590 fields.  
  
@@ -10,7 +12,6 @@ An "Elements" document is created to reformat MARC fields into a structure condu
          1. Run replace_no_schema.xs
          1. Manually edit the result. In the `<collection>` element, delete `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`.
 1. Run create_elements.xsl
-
 
 
 
