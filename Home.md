@@ -2,6 +2,8 @@
 
 This wiki contains instructions for performing remediation processes on Aleph MARC data before migrating to Sierra.
 
+--A WORK IN PROGRESS!
+
 ## Background
 
 Due to the use of subfield $5 to protect potentially local data during the merge of 11 State University System (SUS) Libraries' bibliographic databases, many MARC bibliographic (BIB) records have local data and/or near-match data in MARC 500 fields. In some cases, there are multiple MARC fields with exactly the same data in the subfield $a but a different MARC Organization Code in the subfield $5. This causes unnecessary duplication of data during the de-duplicatation of BIB records within the SUS database which slows down the de-duplication process.
