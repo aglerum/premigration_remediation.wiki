@@ -13,9 +13,11 @@ Due to the use of subfield $5 to protect potentially local data during the merge
 
 ### Step 1. Identify local data in 500 fields to flip to 590 fields.
 
-_Source data:_ SUS records with at least one 500 field by sublibrary, and collection if needed. Parsing the report into sets of 50,000 records might be needed.
+_Source data:_ SUS records with at least one 500 field that has $5. Parsing the report into sets of 250,000 records might be necessary. Annie has worked with 292K row report in OpenRefine.
 
 * Use OpenRefine to filter 500 field data to identify possible local data to move to 590 field.
+
+**Note:** The reason these processes are only recommended for SUS records is due to the copious use of $5 during the Shared Bib merge in 2012. FSC has only recently began using $5, so a report needs to be run to see if there are any FSC 500 fields with $5, and if so, then those 500 $5 should be flipped to 590 $5 before the BSLW dedup process. 
 
 ### Step 2. Remediate near-match data in 500 fields. 
 
@@ -27,3 +29,5 @@ Depending on the preferences of the consortium:
 OR
 
 * Remove existing 500 fields from the Aleph record then replace with 500 fields from the matching OCLC master record.
+
+**Note:** Another reason this process is initially recommended for SUS records is because there are significantly more SUS duplicates. However, this process could be done for the smaller number of FSC duplicates if necessary.
