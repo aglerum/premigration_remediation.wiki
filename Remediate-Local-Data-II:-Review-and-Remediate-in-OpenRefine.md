@@ -12,9 +12,10 @@ Note: Formatting is not required, but it easier to identify columns with shorter
 7.	In the **tag** column pull down menu, go to **Filter>>Text Filter>>Customized Facets>>Facet by blank**.
 8.	In the **Facet/Filter** panel, select **true**.
 9.	In the **All** column pull down menu, go to **Edit rows>>Remove all matching rows**.
-10.     In the **bib** column pull down menu, go to Edit cells>>Fill down.
-11.     In the **oclc** column pull down menu, go to Edit cells>>Fill down.
+10.     In the **bib** column pull down menu, go to **Edit cells>>Fill down**.
+11.     In the **oclc** column pull down menu, go to **Edit cells>>Fill down**.
 12.	Close the **Facet/Filter** panel.
+13.     To export as a CSV file, go to **Export>>Comma-separated value**.
 
 ## Examine 500 fields for possible local data 
 
