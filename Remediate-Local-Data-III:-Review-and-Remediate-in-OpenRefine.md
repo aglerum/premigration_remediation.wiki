@@ -4,7 +4,7 @@
 
 1.	In the **tag** column pull down menu, go to **Facet>>Text Filter**.
 2.	In the **Facet/Filter** panel, select **500**.
-3.	In the **tag** column pull down menu, go to **Edit rows>>Cluster and edit**.
+3.	In the **text** column pull down menu, go to **Edit cells>>Cluster and edit**.
 4.	Chose the most common version of the notes or preferred note.
 5.	For any non-transcribed notes, correct any errors in punctuation, spacing, or spelling, such as `Title from BioMed Central archive volume screen (viewed Mar.9, 2005)` to `...(viewed Mar. 9, 2005)`.
 6.      Delete any rows containing irrelevant data, such as `500 __ .` or `500 __ "`
