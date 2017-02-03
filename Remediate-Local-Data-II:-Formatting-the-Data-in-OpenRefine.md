@@ -2,7 +2,7 @@
 Note: Renaming the columns is not required, but it easier to identify columns with shorter names. Blank rows should be removed.
 
 1.	Open in the "elements" file in OpenRefine (e.g. `fsmed_elements.xml`).
-2.	Remove columns for the parent elements: `record`, `record - tags`, and `record - tags - codes`.
+2.	Remove columns for the parent elements: `record`, `record - field`, and `record - field - codes`.
 3.	In the **All** column pull down menu, go to **Edit columns>>Re-order / Remove columns...**.
 4.	Move columns to this order: **bib** | **tag** | **text** | [codes].
 5.	Rename columns to remove all preceding sibling names. e.g. `record - tag - codes - FTaSU` becomes `FTaSU`.
