@@ -7,7 +7,7 @@ Note: Renaming the columns is not required, but it easier to identify columns wi
 4.	Move columns to this order: **bib** | **tag** | **oclc** | **text** | [codes].
 5.	Rename columns to remove all preceding sibling names. e.g. `record - tag - codes - FTaSU` becomes `FTaSU`.
 6.	If not already selected, **Show As: rows**.\
-7.	In the **tag** column pull down menu, go to **Filter>>Text Filter>>Customized Facets>>Facet by blank**.
+7.	In the **tag** column pull down menu, go to **Facet>>Text Filter>>Customized Facets>>Facet by blank**.
 8.	In the **Facet/Filter** panel, select **true**.
 9.	In the **All** column pull down menu, go to **Edit rows>>Remove all matching rows**.
 10.     In the **bib** column pull down menu, go to **Edit cells>>Fill down**.
