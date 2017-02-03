@@ -2,14 +2,14 @@
 
 ## Examine 500 fields for possible local data 
 
-1.	In the **tag** column pull down menu, go to **Filter>>Text Filter**.
+1.	In the **tag** column pull down menu, go to **Facet>>Text Filter**.
 2.	In the **Facet/Filter** panel, select **500**.
 3.	In the **tag** column pull down menu, go to **Edit rows>>Cluster and edit**.
 4.	Chose the most common version of the notes or preferred note.
 5.	For any non-transcribed notes, correct any errors in punctuation, spacing, or spelling, such as `Title from BioMed Central archive volume screen (viewed Mar.9, 2005)` to `...(viewed Mar. 9, 2005)`.
 6.      Delete any rows containing irrelevant data, such as `500 __ .` or `500 __ "`
 7.	Click **Merge selected and Close**.
-8.	In the **tag** column pull down menu, go to **Filter>>Text Filter**.
+8.	In the **tag** column pull down menu, go to **Facet>>Text Filter**.
 9.	In the **Facet/Filter** panel, select **500** then **Sort by count**.
 10.	Scan the list to identify possible local notes. e.g. `Donated by Dr. Charlotte Maguire.` with only one code -- `FtaSU`.
 11.	If the note is determined to be local:
