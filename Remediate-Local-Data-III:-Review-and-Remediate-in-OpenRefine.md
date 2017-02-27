@@ -2,6 +2,8 @@
 
 ## Examine 500 fields for possible local data 
 
+**In OpenRefine**
+
 1.	In the **tag** column pull down menu, go to **Facet>>Text Filter**.
 2.	In the **Facet/Filter** panel, select **500**.
 3.	In the **text** column pull down menu, go to **Edit cells>>Cluster and edit**.
