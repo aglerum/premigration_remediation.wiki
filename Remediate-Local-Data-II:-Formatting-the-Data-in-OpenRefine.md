@@ -1,3 +1,6 @@
+## Install OpenRefine
+See documentation the OpenRefine Github wiki here: https://github.com/OpenRefine/OpenRefine/wiki/Documentation-For-Users
+
 ## Format the Open Refine data
 Note: Renaming the columns is not required, but it easier to identify columns with shorter names. Blank rows should be removed.
 
