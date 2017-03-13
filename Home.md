@@ -2,7 +2,7 @@
 
 This wiki contains instructions for performing remediation processes on Aleph MARC data before migrating to Sierra.
 
---A WORK IN PROGRESS!
+-Please note this project is in progress and this wiki is continuously being updated.
 
 ## Background
 
