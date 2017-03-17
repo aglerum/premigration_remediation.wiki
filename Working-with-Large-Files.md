@@ -1,0 +1,5 @@
+WORK IN PROGRESS!--
+
+One of the technological challenges of remediating such a large database is the file size limitations of the softwares used to process the data. The first step is to limit the data review set as much as possible to only the records that are relevant to the project's goal. For example, for the 500 Standardization Project, only records that are OCLC duplicates are processed because the OCLC number is the match point used to identify duplicate SUS records. For the Identify Local Data Project, a Python program was developed to compare Aleph local records with OCLC master records to exclude any 500 fields that were present in both--the assumption being that any truly local data would not be present in the OCLC master record. 
+
+Another consideration is minimizing the file size.
